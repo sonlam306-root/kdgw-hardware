@@ -1,0 +1,50 @@
+﻿So luong,Gia tri,Footprint,Ky hieu
+1,Coi ap dien SMD 9x9 (PKMCS0909E) - PWM,Buzzer_Murata_PKMCS0909E,BZ1
+1,220uF/35V,CP_Elec_10x10.5,C1
+17,100nF,C_0603_1608Metric,"C2, C4, C7, C8, C9, C10, C11, C12, C13, C14, C15, C16, C18, C19, C20, C21, C22"
+1,330uF/10V,CP_Elec_6.3x7.7,C3
+2,10uF,C_0805_2012Metric,"C5, C17"
+1,22uF,C_0805_2012Metric,C6
+1,SS54 (chong cam nguoc),D_SMC,D1
+1,SMBJ15CA,D_SMB,D2
+3,SS34,D_SMA,"D3, D6, D7"
+1,LED xanh (nguon),LED_0603_1608Metric,D4
+1,BAT54S,SOT-23,D5
+4,M3,MountingHole_3.2mm_M3_Pad_Via,"H1, H2, H3, H4"
+1,DC 5.5x2.5 >=5A,BarrelJack_Horizontal,J1
+1,FUSE (gia cau chi 5A tren vach),"TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",J2
+1,ESP32 DevKit - hang trai,PinSocket_1x19_P2.54mm_Vertical,J4
+1,ESP32 DevKit - hang phai,PinSocket_1x19_P2.54mm_Vertical,J5
+1,W5500 module 2x5 (DOI CHIEU CHAN),PinSocket_2x05_P2.54mm_Vertical,J6
+1,I2C-EXT (Qwiic: GND 3V3 SDA SCL),JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal,J7
+1,RELAY-A (IDC 2x8),IDC-Header_2x08_P2.54mm_Vertical,J8
+1,RELAY-B (IDC 2x8),IDC-Header_2x08_P2.54mm_Vertical,J9
+1,DI1 DI2 DI3 DI4 GND DI5 DI6 DI7 DI8 GND,"PhoenixContact_MC_1,5_10-G-3.5_1x10_P3.50mm_Horizontal",J10
+1,3V3 5V GND | DI-FAST | RS485 A B GND,"PhoenixContact_MC_1,5_9-G-3.5_1x09_P3.50mm_Horizontal",J11
+1,"AI1..AI3 (3V3,SIG,GND)x3","PhoenixContact_MC_1,5_9-G-3.5_1x09_P3.50mm_Horizontal",J12
+1,"AI4..AI6 (3V3,SIG,GND)x3","PhoenixContact_MC_1,5_9-G-3.5_1x09_P3.50mm_Horizontal",J13
+1,OW: 3V3 DQ GND | LOAD: E+ E- A- A+,"PhoenixContact_MC_1,5_7-G-3.5_1x07_P3.50mm_Horizontal",J14
+1,PWR1: +12V OUT | PWR2: +12V OUT,"PhoenixContact_MC_1,5_4-G-3.5_1x04_P3.50mm_Horizontal",J15
+1,SERVO: S + -,PinHeader_1x03_P2.54mm_Horizontal,J16
+1,TERM 120R,SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm,JP1
+1,33uH 3A,L_12x12mm_H8mm,L1
+1,SS8550,SOT-23,Q1
+1,2N7002,SOT-23,Q2
+2,AO3400A,SOT-23,"Q3, Q4"
+1,MMBT3904,SOT-23,Q5
+18,1k,R_0603_1608Metric,"R1, R5, R7, R9, R11, R13, R15, R17, R19, R21, R22, R23, R24, R25, R26, R34, R41, R43"
+3,4.7k,R_0603_1608Metric,"R2, R3, R27"
+14,10k,R_0603_1608Metric,"R4, R6, R8, R10, R12, R14, R16, R18, R20, R30, R35, R37, R39, R42"
+1,20k,R_0603_1608Metric,R28
+1,8.2k,R_0603_1608Metric,R29
+2,680,R_0603_1608Metric,"R31, R32"
+1,120,R_0603_1608Metric,R33
+2,100,R_0603_1608Metric,"R36, R38"
+1,330,R_0603_1608Metric,R40
+1,LM2596S-5.0,TO-263-5_TabPin3,U1
+1,AMS1117-3.3,SOT-223-3_TabPin2,U2
+1,MCP23017 @0x20,SOIC-28W_7.5x17.9mm_P1.27mm,U3
+1,MCP23017 @0x21,SOIC-28W_7.5x17.9mm_P1.27mm,U4
+2,ULN2803A,SOIC-18W_7.5x11.6mm_P1.27mm,"U5, U6"
+1,HX711,SOP-16_3.9x9.9mm_P1.27mm,U7
+1,MAX3485,SOIC-8_3.9x4.9mm_P1.27mm,U8
