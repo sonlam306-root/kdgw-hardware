@@ -11,7 +11,7 @@ kdgw-hardware/
 | Repo | Dự án | Trạng thái |
 |---|---|---|
 | `kdgw-nntm` | Nông nghiệp thông minh | profile đã duyệt |
-| `kdgw-kimdong-ioc` | KimDong IOC – gateway phòng học | profile nháp |
+| `kdgw-kimdong-ioc` | KimDong IOC – gateway phòng học | profile đã duyệt |
 | `kdgw-project-template` | Mẫu tạo dự án mới (template repo) | mẫu |
 
 Mỗi repo dự án: `profile.json` (hợp đồng duy nhất với phần cứng) · `PORTS.md` · `enclosure/` (vỏ chữ nổi + STL) ·
