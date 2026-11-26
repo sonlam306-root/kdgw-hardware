@@ -1,0 +1,182 @@
+[
+ {
+  "vach": "F",
+  "nhan": "AI1",
+  "co_chu": 2.0,
+  "rong_mm": 4.9
+ },
+ {
+  "vach": "F",
+  "nhan": "AI2",
+  "co_chu": 2.0,
+  "rong_mm": 4.9
+ },
+ {
+  "vach": "F",
+  "nhan": "AI3",
+  "co_chu": 2.0,
+  "rong_mm": 4.9
+ },
+ {
+  "vach": "F",
+  "nhan": "AI4",
+  "co_chu": 2.0,
+  "rong_mm": 4.9
+ },
+ {
+  "vach": "F",
+  "nhan": "AI5",
+  "co_chu": 2.0,
+  "rong_mm": 4.9
+ },
+ {
+  "vach": "F",
+  "nhan": "AI6",
+  "co_chu": 2.0,
+  "rong_mm": 4.9
+ },
+ {
+  "vach": "F",
+  "nhan": "OW",
+  "co_chu": 2.0,
+  "rong_mm": 5.2
+ },
+ {
+  "vach": "F",
+  "nhan": "LOAD",
+  "co_chu": 2.0,
+  "rong_mm": 8.1
+ },
+ {
+  "vach": "L",
+  "nhan": "1",
+  "co_chu": 2.4,
+  "rong_mm": 2.2
+ },
+ {
+  "vach": "L",
+  "nhan": "2",
+  "co_chu": 2.4,
+  "rong_mm": 2.2
+ },
+ {
+  "vach": "L",
+  "nhan": "3",
+  "co_chu": 2.4,
+  "rong_mm": 2.2
+ },
+ {
+  "vach": "L",
+  "nhan": "4",
+  "co_chu": 2.4,
+  "rong_mm": 2.2
+ },
+ {
+  "vach": "L",
+  "nhan": "G",
+  "co_chu": 2.4,
+  "rong_mm": 2.6
+ },
+ {
+  "vach": "L",
+  "nhan": "5",
+  "co_chu": 2.4,
+  "rong_mm": 2.2
+ },
+ {
+  "vach": "L",
+  "nhan": "6",
+  "co_chu": 2.4,
+  "rong_mm": 2.2
+ },
+ {
+  "vach": "L",
+  "nhan": "7",
+  "co_chu": 2.4,
+  "rong_mm": 2.2
+ },
+ {
+  "vach": "L",
+  "nhan": "8",
+  "co_chu": 2.4,
+  "rong_mm": 2.2
+ },
+ {
+  "vach": "L",
+  "nhan": "G",
+  "co_chu": 2.4,
+  "rong_mm": 2.6
+ },
+ {
+  "vach": "L",
+  "nhan": "3V3 5V G",
+  "co_chu": 1.7,
+  "rong_mm": 11.8
+ },
+ {
+  "vach": "L",
+  "nhan": "DI-F",
+  "co_chu": 2.0,
+  "rong_mm": 6.2
+ },
+ {
+  "vach": "L",
+  "nhan": "485",
+  "co_chu": 1.7,
+  "rong_mm": 4.8
+ },
+ {
+  "vach": "B",
+  "nhan": "P1",
+  "co_chu": 2.0,
+  "rong_mm": 3.8
+ },
+ {
+  "vach": "B",
+  "nhan": "P2",
+  "co_chu": 2.0,
+  "rong_mm": 3.8
+ },
+ {
+  "vach": "B",
+  "nhan": "SERVO",
+  "co_chu": 2.0,
+  "rong_mm": 10.2
+ },
+ {
+  "vach": "B",
+  "nhan": "I2C",
+  "co_chu": 2.4,
+  "rong_mm": 5.8
+ },
+ {
+  "vach": "B",
+  "nhan": "12V",
+  "co_chu": 2.4,
+  "rong_mm": 7.0
+ },
+ {
+  "vach": "L",
+  "nhan": "DI",
+  "co_chu": 2.6,
+  "rong_mm": 4.2
+ },
+ {
+  "vach": "B",
+  "nhan": "USB",
+  "co_chu": 2.4,
+  "rong_mm": 7.4
+ },
+ {
+  "vach": "B",
+  "nhan": "LAN",
+  "co_chu": 2.4,
+  "rong_mm": 7.2
+ },
+ {
+  "vach": "B",
+  "nhan": "FUSE 5A",
+  "co_chu": 2.0,
+  "rong_mm": 12.7
+ }
+]

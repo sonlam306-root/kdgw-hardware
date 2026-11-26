@@ -1,0 +1,4 @@
+Khuôn dán thiếc KD-GW RELAY
+Mạch 75.1 x 100.1 mm · tấm khuôn 111.1 x 136.1 x 0.3 mm
+Linh kiện có lỗ khuôn: 67 · số lỗ: 142
+Hàn tay (vách giữa pad < 0.45 mm, không in được): không có

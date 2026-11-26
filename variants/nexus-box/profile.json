@@ -1,0 +1,366 @@
+{
+ "project": "nexusbox",
+ "name": "NEXUS BOX",
+ "hardware": "KD-GW-HW-v1.2",
+ "status": "thương hiệu vỏ chung",
+ "dashboard_name": "",
+ "relay_modules": 2,
+ "lid": [
+  "NEXUS BOX - GATEWAY"
+ ],
+ "relay_lid": [
+  "NEXUS BOX - RELAY"
+ ],
+ "zones": {
+  "A": "Khu A"
+ },
+ "network": {
+  "LAN": "",
+  "camera": "",
+  "power": ""
+ },
+ "ports": [
+  {
+   "port": "AI1",
+   "zone": "",
+   "label": "AI1",
+   "device": "",
+   "power": "",
+   "unit": "",
+   "note": ""
+  },
+  {
+   "port": "AI2",
+   "zone": "",
+   "label": "AI2",
+   "device": "",
+   "power": "",
+   "unit": "",
+   "note": ""
+  },
+  {
+   "port": "AI3",
+   "zone": "",
+   "label": "AI3",
+   "device": "",
+   "power": "",
+   "unit": "",
+   "note": ""
+  },
+  {
+   "port": "AI4",
+   "zone": "",
+   "label": "AI4",
+   "device": "",
+   "power": "",
+   "unit": "",
+   "note": ""
+  },
+  {
+   "port": "AI5",
+   "zone": "",
+   "label": "AI5",
+   "device": "",
+   "power": "",
+   "unit": "",
+   "note": ""
+  },
+  {
+   "port": "AI6",
+   "zone": "",
+   "label": "AI6",
+   "device": "",
+   "power": "",
+   "unit": "",
+   "note": ""
+  },
+  {
+   "port": "OW",
+   "zone": "",
+   "label": "OW",
+   "device": "",
+   "power": "",
+   "unit": "",
+   "note": ""
+  },
+  {
+   "port": "LOAD",
+   "zone": "",
+   "label": "LOAD",
+   "device": "",
+   "power": "",
+   "unit": "",
+   "note": ""
+  },
+  {
+   "port": "DI1",
+   "zone": "",
+   "label": "1",
+   "device": "",
+   "power": "",
+   "unit": "",
+   "note": ""
+  },
+  {
+   "port": "DI2",
+   "zone": "",
+   "label": "2",
+   "device": "",
+   "power": "",
+   "unit": "",
+   "note": ""
+  },
+  {
+   "port": "DI3",
+   "zone": "",
+   "label": "3",
+   "device": "",
+   "power": "",
+   "unit": "",
+   "note": ""
+  },
+  {
+   "port": "DI4",
+   "zone": "",
+   "label": "4",
+   "device": "",
+   "power": "",
+   "unit": "",
+   "note": ""
+  },
+  {
+   "port": "DI5",
+   "zone": "",
+   "label": "5",
+   "device": "",
+   "power": "",
+   "unit": "",
+   "note": ""
+  },
+  {
+   "port": "DI6",
+   "zone": "",
+   "label": "6",
+   "device": "",
+   "power": "",
+   "unit": "",
+   "note": ""
+  },
+  {
+   "port": "DI7",
+   "zone": "",
+   "label": "7",
+   "device": "",
+   "power": "",
+   "unit": "",
+   "note": ""
+  },
+  {
+   "port": "DI8",
+   "zone": "",
+   "label": "8",
+   "device": "",
+   "power": "",
+   "unit": "",
+   "note": ""
+  },
+  {
+   "port": "DI-F",
+   "zone": "",
+   "label": "DI-F",
+   "device": "",
+   "power": "",
+   "unit": "",
+   "note": ""
+  },
+  {
+   "port": "RS485",
+   "zone": "",
+   "label": "RS485",
+   "device": "",
+   "power": "",
+   "unit": "",
+   "note": ""
+  },
+  {
+   "port": "PWR1",
+   "zone": "",
+   "label": "P1",
+   "device": "",
+   "power": "",
+   "unit": "",
+   "note": ""
+  },
+  {
+   "port": "PWR2",
+   "zone": "",
+   "label": "P2",
+   "device": "",
+   "power": "",
+   "unit": "",
+   "note": ""
+  },
+  {
+   "port": "SERVO",
+   "zone": "",
+   "label": "SERVO",
+   "device": "",
+   "power": "",
+   "unit": "",
+   "note": ""
+  },
+  {
+   "port": "I2C",
+   "zone": "",
+   "label": "I2C",
+   "device": "",
+   "power": "",
+   "unit": "",
+   "note": ""
+  },
+  {
+   "port": "RLY1",
+   "zone": "",
+   "label": "RLY1",
+   "device": "",
+   "power": "",
+   "unit": "",
+   "note": ""
+  },
+  {
+   "port": "RLY2",
+   "zone": "",
+   "label": "RLY2",
+   "device": "",
+   "power": "",
+   "unit": "",
+   "note": ""
+  },
+  {
+   "port": "RLY3",
+   "zone": "",
+   "label": "RLY3",
+   "device": "",
+   "power": "",
+   "unit": "",
+   "note": ""
+  },
+  {
+   "port": "RLY4",
+   "zone": "",
+   "label": "RLY4",
+   "device": "",
+   "power": "",
+   "unit": "",
+   "note": ""
+  },
+  {
+   "port": "RLY5",
+   "zone": "",
+   "label": "RLY5",
+   "device": "",
+   "power": "",
+   "unit": "",
+   "note": ""
+  },
+  {
+   "port": "RLY6",
+   "zone": "",
+   "label": "RLY6",
+   "device": "",
+   "power": "",
+   "unit": "",
+   "note": ""
+  },
+  {
+   "port": "RLY7",
+   "zone": "",
+   "label": "RLY7",
+   "device": "",
+   "power": "",
+   "unit": "",
+   "note": ""
+  },
+  {
+   "port": "RLY8",
+   "zone": "",
+   "label": "RLY8",
+   "device": "",
+   "power": "",
+   "unit": "",
+   "note": ""
+  },
+  {
+   "port": "RLY9",
+   "zone": "",
+   "label": "RLY9",
+   "device": "",
+   "power": "",
+   "unit": "",
+   "note": ""
+  },
+  {
+   "port": "RLY10",
+   "zone": "",
+   "label": "RLY10",
+   "device": "",
+   "power": "",
+   "unit": "",
+   "note": ""
+  },
+  {
+   "port": "RLY11",
+   "zone": "",
+   "label": "RLY11",
+   "device": "",
+   "power": "",
+   "unit": "",
+   "note": ""
+  },
+  {
+   "port": "RLY12",
+   "zone": "",
+   "label": "RLY12",
+   "device": "",
+   "power": "",
+   "unit": "",
+   "note": ""
+  },
+  {
+   "port": "RLY13",
+   "zone": "",
+   "label": "RLY13",
+   "device": "",
+   "power": "",
+   "unit": "",
+   "note": ""
+  },
+  {
+   "port": "RLY14",
+   "zone": "",
+   "label": "RLY14",
+   "device": "",
+   "power": "",
+   "unit": "",
+   "note": ""
+  },
+  {
+   "port": "RLY15",
+   "zone": "",
+   "label": "RLY15",
+   "device": "",
+   "power": "",
+   "unit": "",
+   "note": ""
+  },
+  {
+   "port": "RLY16",
+   "zone": "",
+   "label": "RLY16",
+   "device": "",
+   "power": "",
+   "unit": "",
+   "note": ""
+  }
+ ]
+}

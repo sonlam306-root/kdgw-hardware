@@ -1,0 +1,4 @@
+Khuôn dán thiếc KD-GW MAIN v1.2
+Mạch 100.1 x 100.1 mm · tấm khuôn 136.1 x 136.1 x 0.3 mm
+Linh kiện có lỗ khuôn: 87 · số lỗ: 293
+Hàn tay (vách giữa pad < 0.45 mm, không in được): J7 (JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal)
