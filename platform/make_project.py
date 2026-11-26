@@ -93,9 +93,9 @@ def fit_lines(lines, maxw, sizes):
     return out
 
 lid = P.get("lid") or [P["name"]]
-lid_rows = fit_lines(lid[:3], 88, [6.0, 5.0, 4.4][:len(lid[:3])])
+lid_rows = fit_lines(lid[:3], 88, P.get("lid_sizes", [6.0, 5.0, 4.4])[:len(lid[:3])])
 rl = P.get("relay_lid", ["RELAY", "220V"])
-relay_rows = fit_lines(rl[:3], 70, [6.0, 5.0, 4.4][:len(rl[:3])])
+relay_rows = fit_lines(rl[:3], 70, P.get("relay_lid_sizes", [6.0, 5.0, 4.4])[:len(rl[:3])])
 
 BOXW = 15.0
 def splits(words, k):

@@ -6,10 +6,12 @@
  "dashboard_name": "",
  "relay_modules": 2,
  "lid": [
-  "NEXUS BOX - GATEWAY"
+  "NEXUS BOX",
+  "GATEWAY"
  ],
  "relay_lid": [
-  "NEXUS BOX - RELAY"
+  "NEXUS BOX",
+  "RELAY"
  ],
  "zones": {
   "A": "Khu A"
@@ -362,5 +364,13 @@
    "unit": "",
    "note": ""
   }
+ ],
+ "lid_sizes": [
+  8.0,
+  4.5
+ ],
+ "relay_lid_sizes": [
+  7.5,
+  4.5
  ]
 }

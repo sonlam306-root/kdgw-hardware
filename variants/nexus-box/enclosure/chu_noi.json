@@ -1,16 +1,26 @@
 {
  "nap_loi": [
   [
-   "NEXUS BOX - GATEWAY",
-   5.0,
-   0.0
+   "NEXUS BOX",
+   8.0,
+   5.25
+  ],
+  [
+   "GATEWAY",
+   4.5,
+   -7.0
   ]
  ],
  "nap_relay": [
   [
-   "NEXUS BOX - RELAY",
-   4.6,
-   0.0
+   "NEXUS BOX",
+   7.5,
+   5.06
+  ],
+  [
+   "RELAY",
+   4.5,
+   -6.56
   ]
  ],
  "ten_relay": [
